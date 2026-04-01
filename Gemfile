@@ -57,4 +57,4 @@ group :development, :test do
   gem "rails-controller-testing", group: :test
 end
 
-gem "stripe", "~> 18.3"
+gem "stripe", "~> 19.0"
